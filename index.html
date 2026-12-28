@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Digital Radio</title>
+<meta name="theme-color" content="#241052"><meta name="referrer" content="no-referrer"><link rel="manifest" href="app.webmanifest"><link rel="icon" href="small.png"><link rel="apple-touch-icon" href="small.png"><link rel="stylesheet" href="style.css"></head>
+<body><main>
+<header><button id="menu" aria-label="Settings">☰</button><strong>Digital Radio</strong><button id="language">नेपाली</button><button id="theme" aria-label="Theme">☾</button></header>
+<section id="hero"><div class="lines"></div><div id="wave"></div><img src="logo.png" alt=""><h1></h1><p></p></section>
+<nav><button id="world"></button><button id="fav"></button><button id="recent"></button></nav>
+<div class="row"><button hidden id="back" aria-label="Countries">‹</button><input type="search" id="search" autocomplete="off"></div>
+<div id="summary"></div><section id="list"></section>
+<footer hidden><button id="expand"><img src="small.png" alt=""><span><b id="now"></b><small id="status" role="status"></small></span></button><button id="prev" aria-label="Previous">⏮</button><button id="play" aria-label="Play">▶</button><button id="next" aria-label="Next">⏭</button></footer>
+</main>
+<dialog id="settings"><button class="close" aria-label="Close">×</button><h2>Digital Radio</h2><p>Free forever · A part of SAMP Tech.</p><button id="install"></button><p id="hint"></p><label id="sleepLabel" for="sleep"></label><select id="sleep"></select><p id="privacy"></p><small>Radio Browser · Digital Radio 1.1.1</small></dialog>
+<dialog id="player"><button class="close" aria-label="Close">×</button><div class="disc"><img src="logo.png" alt=""></div><h2 id="full"></h2><p id="extra"></p><div id="tune" role="group"><div class="needle"></div></div><small id="swipe"></small><div class="buttons"><button id="last" aria-label="Previous">⏮</button><button id="toggle">▶</button><button id="forward" aria-label="Next">⏭</button><button id="heart" aria-label="Favourite"></button></div><input id="volume" type="range" min="0" max="1" step=".01" value="1" aria-label="Volume"></dialog>
+<script src="app.js"></script></body></html>
