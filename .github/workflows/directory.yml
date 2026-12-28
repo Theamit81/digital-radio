@@ -1,0 +1,22 @@
+name: Refresh station availability
+on:
+  schedule:
+    - cron: '27 6 * * 1'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  directory:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 refresh.py
+      - name: Save changed station order
+        run: |
+          git add stations/*.json
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Prioritise recently available stations"
+          git push
